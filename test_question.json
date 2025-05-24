@@ -1,0 +1,31 @@
+[
+  {
+    "text": "What does the name 'Meni' imply about King Narmer's reign?",
+    "spans": [
+      {
+        "start": 4,
+        "end": 5,
+        "text": "'Meni'",
+        "label": "PERSONAL_DETAILS"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "text": "Narmer",
+        "label": "PHARAOH"
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "text": "name 'Meni'",
+        "label": "PERSONAL_DETAILS"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "text": "King Narmer's reign",
+        "label": "PERSONAL_DETAILS"
+      }
+    ]
+  }
+]
